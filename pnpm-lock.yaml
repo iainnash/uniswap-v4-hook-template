@@ -1,0 +1,182 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: false
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    dependencies:
+      '@openzeppelin/contracts':
+        specifier: ^5.0.2
+        version: 5.0.2
+      '@openzeppelin/uniswap-hooks':
+        specifier: ^1.2.1
+        version: 1.2.1
+      '@uniswap/permit2':
+        specifier: https://github.com/Uniswap/permit2#cc56ad0f3439c502c246fc5cfcc3db92bb8b7219
+        version: https://codeload.github.com/Uniswap/permit2/tar.gz/cc56ad0f3439c502c246fc5cfcc3db92bb8b7219
+      '@uniswap/universal-router':
+        specifier: https://github.com/Uniswap/universal-router#3663f6db6e2fe121753cd2d899699c2dc75dca86
+        version: https://codeload.github.com/Uniswap/universal-router/tar.gz/3663f6db6e2fe121753cd2d899699c2dc75dca86
+      '@uniswap/v4-core':
+        specifier: https://github.com/Uniswap/v4-core#a7cf038cd568801a79a9b4cf92cd5b52c95c8585
+        version: https://codeload.github.com/Uniswap/v4-core/tar.gz/a7cf038cd568801a79a9b4cf92cd5b52c95c8585
+      '@uniswap/v4-periphery':
+        specifier: https://github.com/Uniswap/v4-periphery#eeb3eff28dd5f5f17aa94180fa3610ff59b0e1c8
+        version: https://codeload.github.com/Uniswap/v4-periphery/tar.gz/eeb3eff28dd5f5f17aa94180fa3610ff59b0e1c8
+      ds-test:
+        specifier: https://github.com/dapphub/ds-test#cd98eff28324bfac652e63a239a60632a761790b
+        version: https://codeload.github.com/dapphub/ds-test/tar.gz/cd98eff28324bfac652e63a239a60632a761790b
+      forge-std:
+        specifier: https://github.com/foundry-rs/forge-std#v1.9.1
+        version: https://codeload.github.com/foundry-rs/forge-std/tar.gz/07263d193d621c4b2b0ce8b4d54af58f6957d97d
+      hookmate:
+        specifier: https://github.com/akshatmittal/hookmate#33408fbc15e083eb0bc4205fa37cb6ba0a926f44
+        version: '@hookmate/utils@https://codeload.github.com/akshatmittal/hookmate/tar.gz/33408fbc15e083eb0bc4205fa37cb6ba0a926f44'
+      prettier:
+        specifier: ^3.0.3
+        version: 3.7.4
+      prettier-plugin-solidity:
+        specifier: ^1.4.1
+        version: 1.4.3(prettier@3.7.4)
+      solady:
+        specifier: 0.0.132
+        version: 0.0.132
+      solmate:
+        specifier: 6.8.0
+        version: 6.8.0
+
+packages:
+
+  '@hookmate/utils@https://codeload.github.com/akshatmittal/hookmate/tar.gz/33408fbc15e083eb0bc4205fa37cb6ba0a926f44':
+    resolution: {tarball: https://codeload.github.com/akshatmittal/hookmate/tar.gz/33408fbc15e083eb0bc4205fa37cb6ba0a926f44}
+    version: 0.1.0
+
+  '@openzeppelin/contracts@5.0.2':
+    resolution: {integrity: sha512-ytPc6eLGcHHnapAZ9S+5qsdomhjo6QBHTDRRBFfTxXIpsicMhVPouPgmUPebZZZGX7vt9USA+Z+0M0dSVtSUEA==}
+
+  '@openzeppelin/contracts@5.5.0':
+    resolution: {integrity: sha512-R8hq4zmKKWP2c7OxeRgAcjZwvF5W0Qq2OIX7degrtdM52Q9xYr4MLJdUAVPKGUewNJ1qo+M6YiZLLnNUnjP/gg==}
+
+  '@openzeppelin/uniswap-hooks@1.2.1':
+    resolution: {integrity: sha512-x8mOuXtiHX3uOutu+v3VFYVyaC/R2nQ9EJNoV21+c1YsJMx0LNdyIbKb5Xm3hDfWrAeRKwqA9eMff7S+ZvPMDg==}
+
+  '@solidity-parser/parser@0.20.2':
+    resolution: {integrity: sha512-rbu0bzwNvMcwAjH86hiEAcOeRI2EeK8zCkHDrFykh/Al8mvJeFmjy3UrE7GYQjNwOgbGUUtCn5/k8CB8zIu7QA==}
+
+  '@uniswap/permit2@https://codeload.github.com/Uniswap/permit2/tar.gz/cc56ad0f3439c502c246fc5cfcc3db92bb8b7219':
+    resolution: {tarball: https://codeload.github.com/Uniswap/permit2/tar.gz/cc56ad0f3439c502c246fc5cfcc3db92bb8b7219}
+    version: 1.0.0
+
+  '@uniswap/universal-router@https://codeload.github.com/Uniswap/universal-router/tar.gz/3663f6db6e2fe121753cd2d899699c2dc75dca86':
+    resolution: {tarball: https://codeload.github.com/Uniswap/universal-router/tar.gz/3663f6db6e2fe121753cd2d899699c2dc75dca86}
+    version: 2.0.0
+    engines: {node: '>=14'}
+
+  '@uniswap/v2-core@1.0.1':
+    resolution: {integrity: sha512-MtybtkUPSyysqLY2U210NBDeCHX+ltHt3oADGdjqoThZaFRDKwM6k1Nb3F0A3hk5hwuQvytFWhrWHOEq6nVJ8Q==}
+    engines: {node: '>=10'}
+
+  '@uniswap/v3-core@1.0.0':
+    resolution: {integrity: sha512-kSC4djMGKMHj7sLMYVnn61k9nu+lHjMIxgg9CDQT+s2QYLoA56GbSK9Oxr+qJXzzygbkrmuY6cwgP6cW2JXPFA==}
+    engines: {node: '>=10'}
+
+  '@uniswap/v4-core@1.0.2':
+    resolution: {integrity: sha512-X15Tm2wWd+USAzEExMbo+g9naA6QN6mPgWm0MzDwRNlOfaNlepfUpSyt9RSrUfEODspwbyWbcLg6t5nwc/e7lg==}
+
+  '@uniswap/v4-core@https://codeload.github.com/Uniswap/v4-core/tar.gz/a7cf038cd568801a79a9b4cf92cd5b52c95c8585':
+    resolution: {tarball: https://codeload.github.com/Uniswap/v4-core/tar.gz/a7cf038cd568801a79a9b4cf92cd5b52c95c8585}
+    version: 1.0.1
+
+  '@uniswap/v4-periphery@1.0.3':
+    resolution: {integrity: sha512-JxLL0Djv9XcMvI2PatEnWrCrxuEaYNVhHxstndBOP+aJfh1XLg5ec8SDZ0xyoVfg2ElJTvuKpBgnu90bNValsg==}
+
+  '@uniswap/v4-periphery@https://codeload.github.com/Uniswap/v4-periphery/tar.gz/eeb3eff28dd5f5f17aa94180fa3610ff59b0e1c8':
+    resolution: {tarball: https://codeload.github.com/Uniswap/v4-periphery/tar.gz/eeb3eff28dd5f5f17aa94180fa3610ff59b0e1c8}
+    version: 1.0.1
+
+  ds-test@https://codeload.github.com/dapphub/ds-test/tar.gz/cd98eff28324bfac652e63a239a60632a761790b:
+    resolution: {tarball: https://codeload.github.com/dapphub/ds-test/tar.gz/cd98eff28324bfac652e63a239a60632a761790b}
+    version: 1.0.0
+
+  forge-std@https://codeload.github.com/foundry-rs/forge-std/tar.gz/07263d193d621c4b2b0ce8b4d54af58f6957d97d:
+    resolution: {tarball: https://codeload.github.com/foundry-rs/forge-std/tar.gz/07263d193d621c4b2b0ce8b4d54af58f6957d97d}
+    version: 1.9.1
+
+  prettier-plugin-solidity@1.4.3:
+    resolution: {integrity: sha512-Mrr/iiR9f9IaeGRMZY2ApumXcn/C5Gs3S7B7hWB3gigBFML06C0yEyW86oLp0eqiA0qg+46FaChgLPJCj/pIlg==}
+    engines: {node: '>=18'}
+    peerDependencies:
+      prettier: '>=2.3.0'
+
+  prettier@3.7.4:
+    resolution: {integrity: sha512-v6UNi1+3hSlVvv8fSaoUbggEM5VErKmmpGA7Pl3HF8V6uKY7rvClBOJlH6yNwQtfTueNkGVpOv/mtWL9L4bgRA==}
+    engines: {node: '>=14'}
+    hasBin: true
+
+  semver@7.7.3:
+    resolution: {integrity: sha512-SdsKMrI9TdgjdweUSR9MweHA4EJ8YxHn8DFaDisvhVlUOe4BF1tLD7GAj0lIqWVl+dPb/rExr0Btby5loQm20Q==}
+    engines: {node: '>=10'}
+    hasBin: true
+
+  solady@0.0.132:
+    resolution: {integrity: sha512-qMdj/Y5fgPmxcis3eTs1Z03Qt/DVt1VJmlugRNjw7DySkrMOW/rHNyUVqqvevsYaGXgbPT54z68chDNesFnH+Q==}
+
+  solmate@6.8.0:
+    resolution: {integrity: sha512-/oI8kgEvSxGG1mrFv3FmCEZd0F8Z9VzRmoYMIhzmmzt6mjtPwfdCm3oh8yOL7bMHJBSfXJuMpnMPrM0uyaKsKg==}
+
+snapshots:
+
+  '@hookmate/utils@https://codeload.github.com/akshatmittal/hookmate/tar.gz/33408fbc15e083eb0bc4205fa37cb6ba0a926f44': {}
+
+  '@openzeppelin/contracts@5.0.2': {}
+
+  '@openzeppelin/contracts@5.5.0': {}
+
+  '@openzeppelin/uniswap-hooks@1.2.1':
+    dependencies:
+      '@openzeppelin/contracts': 5.5.0
+      '@uniswap/v4-core': 1.0.2
+      '@uniswap/v4-periphery': 1.0.3
+
+  '@solidity-parser/parser@0.20.2': {}
+
+  '@uniswap/permit2@https://codeload.github.com/Uniswap/permit2/tar.gz/cc56ad0f3439c502c246fc5cfcc3db92bb8b7219': {}
+
+  '@uniswap/universal-router@https://codeload.github.com/Uniswap/universal-router/tar.gz/3663f6db6e2fe121753cd2d899699c2dc75dca86':
+    dependencies:
+      '@openzeppelin/contracts': 5.0.2
+      '@uniswap/v2-core': 1.0.1
+      '@uniswap/v3-core': 1.0.0
+
+  '@uniswap/v2-core@1.0.1': {}
+
+  '@uniswap/v3-core@1.0.0': {}
+
+  '@uniswap/v4-core@1.0.2': {}
+
+  '@uniswap/v4-core@https://codeload.github.com/Uniswap/v4-core/tar.gz/a7cf038cd568801a79a9b4cf92cd5b52c95c8585': {}
+
+  '@uniswap/v4-periphery@1.0.3': {}
+
+  '@uniswap/v4-periphery@https://codeload.github.com/Uniswap/v4-periphery/tar.gz/eeb3eff28dd5f5f17aa94180fa3610ff59b0e1c8': {}
+
+  ds-test@https://codeload.github.com/dapphub/ds-test/tar.gz/cd98eff28324bfac652e63a239a60632a761790b: {}
+
+  forge-std@https://codeload.github.com/foundry-rs/forge-std/tar.gz/07263d193d621c4b2b0ce8b4d54af58f6957d97d: {}
+
+  prettier-plugin-solidity@1.4.3(prettier@3.7.4):
+    dependencies:
+      '@solidity-parser/parser': 0.20.2
+      prettier: 3.7.4
+      semver: 7.7.3
+
+  prettier@3.7.4: {}
+
+  semver@7.7.3: {}
+
+  solady@0.0.132: {}
+
+  solmate@6.8.0: {}
